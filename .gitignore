@@ -1,0 +1,9 @@
+db.sqlite3
+src/db.sqlite3
+src/media/
+src/staticfiles/
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
